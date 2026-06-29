@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beaute & Esthetique - Jannah</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+            background-color: #f9f9fb;
+            color: #222222;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .card {
+            width: 100%;
+            max-width: 480px;
+            background: #ffffff;
+            border: 1px solid rgba(225, 26, 43, 0.15);
+            border-radius: 28px;
+            padding: 40px 30px;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(225, 26, 43, 0.06), 0 0 25px rgba(0, 0, 0, 0.03);
+        }
+
+        .logo-container {
+            width: 150px;
+            height: 150px;
+            margin: 0 auto 25px;
+            border-radius: 28px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(225, 26, 43, 0.15);
+        }
+
+        .logo-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        h1 {
+            font-size: 24px;
+            font-weight: 700;
+            color: #222222;
+            letter-spacing: 0.5px;
+            margin-bottom: 6px;
+            text-transform: uppercase;
+        }
+
+        .tagline {
+            font-size: 14px;
+            color: #e11a2b;
+            margin-bottom: 30px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+        }
+
+        .links-wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            min-height: 52px;
+            padding: 15px 20px;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 600;
+            line-height: 1.25;
+            border-radius: 14px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .btn:hover,
+        .btn:focus-visible {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .btn-fb-1 {
+            background-color: #1877f2;
+        }
+
+        .btn-insta {
+            background: linear-gradient(45deg, #f09433, #dc2743, #bc1888);
+        }
+
+        .btn-tiktok {
+            background-color: #000000;
+        }
+
+        .btn-wa {
+            background-color: #25d366;
+        }
+
+        .btn-location {
+            background-color: #ea4335;
+        }
+
+        .footer {
+            margin-top: 35px;
+            font-size: 11px;
+            color: #aaaaaa;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+    <main class="card">
+        <div class="logo-container">
+            <img src="logo-jannah.jpg" alt="Logo Jannah Beaute & Esthetique">
+        </div>
+
+        <h1>Beaute & Esthetique</h1>
+        <div class="tagline">Jannah</div>
+
+        <div class="links-wrapper">
+            <a href="https://www.facebook.com/share/1LJDVv6jUT/?mibextid=wwXIfr" class="btn btn-fb-1" target="_blank" rel="noopener noreferrer">Page Facebook</a>
+            <a href="https://www.instagram.com/centre_jannah?igsh=NjExc25zYWQ2NGdl" class="btn btn-insta" target="_blank" rel="noopener noreferrer">Instagram (@centre_jannah)</a>
+            <a href="https://www.tiktok.com/@centre_jennah?_r=1&_t=ZS-97cpuje1iT6" class="btn btn-tiktok" target="_blank" rel="noopener noreferrer">TikTok (@centre_jennah)</a>
+            <a href="https://wa.me/21652081570" class="btn btn-wa" target="_blank" rel="noopener noreferrer">Contact WhatsApp Direct</a>
+            <a href="https://www.google.com/maps/place/35%C2%B024'47.6%22N+11%C2%B000'06.5%22E/@35.4132156,10.9992409,17z/data=!3m1!4b1!4m4!3m3!8m2!3d35.4132156!4d11.0018158?hl=en&entry=ttu&g_ep=EgoyMDI2MDYyNC4wIKXMDSoASAFQAw%3D%3D" class="btn btn-location" target="_blank" rel="noopener noreferrer">Notre Localisation (Google Maps)</a>
+        </div>
+
+        <div class="footer">
+            &copy; 2026 Jannah Beaute & Esthetique. Tous droits reserves.
+        </div>
+    </main>
+</body>
+</html>
